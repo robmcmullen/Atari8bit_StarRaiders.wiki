@@ -1,0 +1,6 @@
+mapping the atari!
+
+chunk loader
+
+* INITAD address 2e2: put address here for initialization routine
+* RUNAD address 2e0: run address after completion of loading
