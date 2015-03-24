@@ -1,0 +1,4 @@
+Development blog for the `Player/Missile podcast <http://playermissile.com>`_
+
+* Episode 10: :ref:`creating an xex version <ep10>`.
+
